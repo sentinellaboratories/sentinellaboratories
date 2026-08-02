@@ -94,8 +94,8 @@
             <div class="inline-flex items-center gap-3 bg-[#060D1A] px-4 py-2 rounded-full border border-slate-800 mt-4">
                 <span class="text-emerald text-sm">✓</span>
                 <span class="text-slate-500 text-[10px] font-bold uppercase tracking-widest">
-                    <span class="lang-en">14-Year Backtest: PF 5.00 • RF 7.29 • Sharpe 2.48 • $32,940 Net Profit • Live Tracked</span>
-                    <span class="lang-pt">Backtest de 14 Anos: PF 5.00 • RF 7.29 • Sharpe 2.48 • $32.940 Lucro Líquido • Rastreado Live</span>
+                    <span class="lang-en">14-Year Backtest: PF 5.37 • RF 6.91 • Sharpe 2.55 • $31,204 Net Profit • Live Tracked</span>
+                    <span class="lang-pt">Backtest de 14 Anos: PF 5.37 • RF 6.91 • Sharpe 2.55 • $31.204 Lucro Líquido • Rastreado Live</span>
                 </span>
             </div>
         </div>
@@ -112,7 +112,8 @@
                 <a href="#dashboard" class="block py-2 hover:text-white transition"><span class="lang-en">2. Dashboard</span><span class="lang-pt">2. Painel</span></a>
                 <a href="#indicators" class="block py-2 hover:text-white transition"><span class="lang-en">3. Entry Logic</span><span class="lang-pt">3. Lógica de Entrada</span></a>
                 <a href="#guardian" class="block py-2 hover:text-white transition"><span class="lang-en">4. AI Guardian</span><span class="lang-pt">4. AI Guardian</span></a>
-                <a href="#faq" class="block py-2 hover:text-white transition"><span class="lang-en">5. FAQ</span><span class="lang-pt">5. Perguntas Frequentes</span></a>
+                <a href="#robustness" class="block py-2 hover:text-white transition"><span class="lang-en">5. Robustness Analysis</span><span class="lang-pt">5. Análise de Robustez</span></a>
+                <a href="#faq" class="block py-2 hover:text-white transition"><span class="lang-en">6. FAQ</span><span class="lang-pt">6. Perguntas Frequentes</span></a>
             </div>
         </aside>
 
@@ -253,10 +254,123 @@
                 </p>
             </section>
 
-            <!-- 5. FAQ -->
-            <section id="faq" class="scroll-mt-32">
+            <!-- 5. ROBUSTNESS ANALYSIS -->
+            <section id="robustness" class="scroll-mt-32">
                 <div class="flex items-center gap-4 mb-6">
                     <div class="w-10 h-10 rounded-xl bg-emerald/20 flex items-center justify-center text-emerald font-bold text-xl">5</div>
+                    <h2 class="text-3xl font-bold uppercase italic"><span class="lang-en">Robustness Analysis</span><span class="lang-pt">Análise de Robustez</span></h2>
+                </div>
+
+                <div class="card-gradient p-8 rounded-2xl mb-6">
+                    <p class="text-slate-300 leading-relaxed lang-en">Beyond the single 14-year backtest run, we subject every flagship configuration to a <strong>statistical robustness screen</strong> before it ships: 2,000-iteration Monte Carlo resampling of the realized trades, plus a temporal-stability deep-dive checking whether the edge holds up across every individual year and every rolling window of the test. This is an <strong>internal robustness analysis</strong> performed with our own auditing methodology — not a third-party certification. We publish it anyway, caveats included, because a number we're willing to show you unfiltered is worth more than a number that only looks good.</p>
+                    <p class="text-slate-300 leading-relaxed lang-pt">Além do backtest único de 14 anos, submetemos toda configuração flagship a uma <strong>triagem estatística de robustez</strong> antes de lançar: reamostragem Monte Carlo de 2.000 iterações sobre os trades realizados, mais uma análise de estabilidade temporal verificando se o edge se sustenta em cada ano individual e em cada janela móvel do teste. Esta é uma <strong>análise interna de robustez</strong>, feita com nossa própria metodologia de auditoria — não é uma certificação de terceiros. Publicamos mesmo assim, com os alertas incluídos, porque um número que topamos mostrar sem filtro vale mais que um número que só parece bom.</p>
+                </div>
+
+                <!-- Verdict banner -->
+                <div class="bg-emerald/10 border border-emerald/40 rounded-2xl p-6 mb-6 text-center">
+                    <p class="text-emerald text-xs font-bold uppercase tracking-[0.3em] mb-2">
+                        <span class="lang-en">Verdict</span><span class="lang-pt">Veredito</span>
+                    </p>
+                    <p class="text-3xl font-black uppercase italic text-white">ROBUST</p>
+                    <p class="text-slate-400 text-sm mt-2 max-w-xl mx-auto">
+                        <span class="lang-en">The realized edge holds up under randomized trade ordering. Monte Carlo drawdowns stay close to the observed run and the probability of a losing outcome across 2,000 resamples is negligible.</span>
+                        <span class="lang-pt">O edge realizado se sustenta sob reordenação aleatória dos trades. Os drawdowns simulados por Monte Carlo ficam próximos do resultado observado e a probabilidade de um resultado perdedor em 2.000 reamostragens é desprezível.</span>
+                    </p>
+                </div>
+
+                <!-- KPI row -->
+                <div class="grid grid-cols-2 md:grid-cols-5 gap-3 mb-6">
+                    <div class="card-gradient p-4 rounded-xl text-center">
+                        <p class="text-2xl font-black text-white mono">$31,204</p>
+                        <p class="text-[10px] uppercase tracking-widest text-slate-500 mt-1"><span class="lang-en">Net Profit</span><span class="lang-pt">Lucro Líquido</span></p>
+                    </div>
+                    <div class="card-gradient p-4 rounded-xl text-center">
+                        <p class="text-2xl font-black text-emerald mono">5.37</p>
+                        <p class="text-[10px] uppercase tracking-widest text-slate-500 mt-1"><span class="lang-en">Profit Factor</span><span class="lang-pt">Fator de Lucro</span></p>
+                    </div>
+                    <div class="card-gradient p-4 rounded-xl text-center">
+                        <p class="text-2xl font-black text-white mono">68.2%</p>
+                        <p class="text-[10px] uppercase tracking-widest text-slate-500 mt-1"><span class="lang-en">Win Rate</span><span class="lang-pt">Taxa de Acerto</span></p>
+                    </div>
+                    <div class="card-gradient p-4 rounded-xl text-center">
+                        <p class="text-2xl font-black text-yellow-400 mono">11.52%</p>
+                        <p class="text-[10px] uppercase tracking-widest text-slate-500 mt-1"><span class="lang-en">Max Equity DD</span><span class="lang-pt">Máx. DD Capital</span></p>
+                    </div>
+                    <div class="card-gradient p-4 rounded-xl text-center">
+                        <p class="text-2xl font-black text-emerald mono">0.0%</p>
+                        <p class="text-[10px] uppercase tracking-widest text-slate-500 mt-1"><span class="lang-en">P(loss), MC</span><span class="lang-pt">P(perda), MC</span></p>
+                    </div>
+                </div>
+
+                <!-- Grid caveat — kept prominent, never removed -->
+                <div class="bg-yellow-500/10 border border-yellow-500/30 rounded-2xl p-6 mb-6">
+                    <p class="text-yellow-400 text-xs font-bold uppercase tracking-widest mb-2">
+                        <span class="lang-en">⚠️ Read This Before the Rest</span><span class="lang-pt">⚠️ Leia Isto Antes do Resto</span>
+                    </p>
+                    <p class="text-slate-300 text-sm leading-relaxed lang-en">Max equity (floating) drawdown of <strong>11.52%</strong> is 6.7× the max balance drawdown (1.71%). This is characteristic of grid systems: closed-trade statistics understate true capital-at-risk, because the basket can sit deep underwater between recovery levels while the closed-balance line still looks smooth. <strong>Size your capital against the equity figure, not the balance figure.</strong></p>
+                    <p class="text-slate-300 text-sm leading-relaxed lang-pt">O drawdown máximo de capital (flutuante) de <strong>11.52%</strong> é 6,7× o drawdown máximo de saldo (1,71%). Isso é característico de sistemas de grid: as estatísticas de trades fechados subestimam o capital real em risco, porque a cesta pode ficar bastante submersa entre níveis de recuperação enquanto a linha de saldo fechado ainda parece lisa. <strong>Dimensione seu capital pela figura de capital líquido (equity), não pela de saldo.</strong></p>
+                </div>
+
+                <!-- Monte Carlo detail -->
+                <div class="card-gradient p-6 rounded-2xl mb-6">
+                    <h3 class="text-emerald font-bold uppercase tracking-widest mb-3 text-sm">
+                        <span class="lang-en">🎲 Monte Carlo Robustness (2,000 simulations)</span><span class="lang-pt">🎲 Robustez Monte Carlo (2.000 simulações)</span>
+                    </h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4 lang-en">The 1,337 realized trades are resampled with replacement 2,000 times to test whether the edge survives a different ordering and mix of the same trades — the standard screen for luck versus structural edge.</p>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4 lang-pt">Os 1.337 trades realizados são reamostrados com reposição 2.000 vezes para testar se o edge sobrevive a uma ordem e combinação diferentes dos mesmos trades — a triagem padrão para distinguir sorte de edge estrutural.</p>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 text-center">
+                        <div class="bg-[#060D1A] rounded-xl p-3">
+                            <p class="text-white font-bold mono">24,928</p>
+                            <p class="text-[10px] text-slate-500 uppercase mt-1"><span class="lang-en">Worst 5% Net</span><span class="lang-pt">Pior 5% Líquido</span></p>
+                        </div>
+                        <div class="bg-[#060D1A] rounded-xl p-3">
+                            <p class="text-white font-bold mono">30,919</p>
+                            <p class="text-[10px] text-slate-500 uppercase mt-1"><span class="lang-en">Median Net</span><span class="lang-pt">Mediana Líquido</span></p>
+                        </div>
+                        <div class="bg-[#060D1A] rounded-xl p-3">
+                            <p class="text-emerald font-bold mono">2.61%</p>
+                            <p class="text-[10px] text-slate-500 uppercase mt-1"><span class="lang-en">MC P95 Drawdown</span><span class="lang-pt">MC P95 Drawdown</span></p>
+                        </div>
+                        <div class="bg-[#060D1A] rounded-xl p-3">
+                            <p class="text-white font-bold mono">6.14%</p>
+                            <p class="text-[10px] text-slate-500 uppercase mt-1"><span class="lang-en">Worst Observed DD</span><span class="lang-pt">Pior DD Observado</span></p>
+                        </div>
+                    </div>
+                    <p class="text-slate-500 text-xs mt-4 italic lang-en">MC P95 drawdown (2.61%) is a more realistic worst-case figure to size against than the single-run backtest drawdown — it already accounts for a range of trade orderings, not just the one sequence that happened historically.</p>
+                    <p class="text-slate-500 text-xs mt-4 italic lang-pt">O drawdown MC P95 (2,61%) é uma referência de pior caso mais realista para dimensionamento do que o drawdown de uma única rodada de backtest — ele já contempla uma faixa de ordenações de trades, não só a sequência que aconteceu historicamente.</p>
+                </div>
+
+                <!-- Temporal stability detail -->
+                <div class="card-gradient p-6 rounded-2xl mb-6">
+                    <h3 class="text-emerald font-bold uppercase tracking-widest mb-3 text-sm">
+                        <span class="lang-en">📅 Temporal Stability: STRONG</span><span class="lang-pt">📅 Estabilidade Temporal: FORTE</span>
+                    </h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4 lang-en">Tests whether the realized edge is stable across time — not concentrated in a few lucky years or months. This is a temporal-robustness analysis of the realized track record; it is not a walk-forward optimization, which would require the strategy source code and price data run fresh out-of-sample.</p>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-4 lang-pt">Testa se o edge realizado é estável ao longo do tempo — não concentrado em poucos anos ou meses de sorte. É uma análise de robustez temporal do track record realizado; não é uma otimização walk-forward, que exigiria o código-fonte da estratégia e dados de preço rodados do zero fora da amostra.</p>
+                    <ul class="text-slate-300 text-sm leading-relaxed space-y-2">
+                        <li class="flex gap-3"><span class="text-emerald font-bold">✓</span> <span class="lang-en"><strong>14 of 14 years profitable</strong> (2012–2025), no losing calendar year across the full test.</span><span class="lang-pt"><strong>14 de 14 anos lucrativos</strong> (2012–2025), nenhum ano-calendário perdedor em todo o teste.</span></li>
+                        <li class="flex gap-3"><span class="text-emerald font-bold">✓</span> <span class="lang-en"><strong>Late/early expectancy ratio = 1.00.</strong> Split chronologically in half, the second half of the track record reproduces the first — the edge shows no decay over time, a strong sign it's structural rather than a fading anomaly.</span><span class="lang-pt"><strong>Razão de expectativa tardia/inicial = 1,00.</strong> Dividido cronologicamente ao meio, a segunda metade do track record reproduz a primeira — o edge não mostra decaimento ao longo do tempo, forte sinal de que é estrutural, não uma anomalia que se esvai.</span></li>
+                        <li class="flex gap-3"><span class="text-emerald font-bold">✓</span> <span class="lang-en"><strong>0 of 1,248 rolling 90-trade windows had negative risk-adjusted return.</strong> No sustained losing regime anywhere in the realized sequence.</span><span class="lang-pt"><strong>0 de 1.248 janelas móveis de 90 trades tiveram retorno ajustado ao risco negativo.</strong> Nenhum regime de perda sustentada em qualquer trecho da sequência realizada.</span></li>
+                        <li class="flex gap-3"><span class="text-emerald font-bold">✓</span> <span class="lang-en"><strong>Profit well distributed:</strong> best single month = 9.4% of total profit; top 5 months = 31.1%. Not dependent on a handful of outlier months.</span><span class="lang-pt"><strong>Lucro bem distribuído:</strong> melhor mês único = 9,4% do lucro total; top 5 meses = 31,1%. Não depende de um punhado de meses fora da curva.</span></li>
+                    </ul>
+                </div>
+
+                <!-- Methodology note -->
+                <div class="bg-emerald/5 p-6 rounded-2xl border border-emerald/20">
+                    <p class="text-emerald text-xs font-bold uppercase tracking-widest mb-2">
+                        <span class="lang-en">Methodology Note</span><span class="lang-pt">Nota de Metodologia</span>
+                    </p>
+                    <p class="text-slate-400 text-sm leading-relaxed">
+                        <span class="lang-en">Monte Carlo resampling tests robustness of the realized track record to trade ordering and selection. It does not simulate unseen market conditions and complements — not replaces — forward / walk-forward testing on live or out-of-sample data. This analysis pairs with, and does not substitute, the live MyFxBook track record linked in the footer below.</span>
+                        <span class="lang-pt">A reamostragem Monte Carlo testa a robustez do track record realizado à ordenação e seleção de trades. Não simula condições de mercado inéditas e complementa — não substitui — o teste forward / walk-forward em dados live ou fora da amostra. Esta análise se soma, e não substitui, o track record live do MyFxBook linkado no rodapé abaixo.</span>
+                    </p>
+                </div>
+            </section>
+
+            <!-- 6. FAQ -->
+            <section id="faq" class="scroll-mt-32">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="w-10 h-10 rounded-xl bg-emerald/20 flex items-center justify-center text-emerald font-bold text-xl">6</div>
                     <h2 class="text-3xl font-bold uppercase italic"><span class="lang-en">Frequently Asked Questions</span><span class="lang-pt">Perguntas Frequentes</span></h2>
                 </div>
                 <div class="space-y-4">
@@ -277,6 +391,12 @@
                         <h4 class="text-white font-bold text-sm mb-2 lang-pt">Posso rodar em outro par ou timeframe?</h4>
                         <p class="text-slate-400 text-sm leading-relaxed lang-en">QuantumGrid Smart is validated specifically for <strong>EURUSD M15</strong>. Running on other instruments or timeframes is unsupported and results will not match the validated figures.</p>
                         <p class="text-slate-400 text-sm leading-relaxed lang-pt">O QuantumGrid Smart é validado especificamente para <strong>EURUSD M15</strong>. Rodar em outros instrumentos ou timeframes não é suportado e os resultados não vão corresponder aos números validados.</p>
+                    </div>
+                    <div class="card-gradient p-6 rounded-2xl">
+                        <h4 class="text-white font-bold text-sm mb-2 lang-en">Is the Robustness Analysis independently verified?</h4>
+                        <h4 class="text-white font-bold text-sm mb-2 lang-pt">A Análise de Robustez é verificada de forma independente?</h4>
+                        <p class="text-slate-400 text-sm leading-relaxed lang-en">No — it's an <strong>internal analysis</strong> we run on our own products using our own auditing methodology (Monte Carlo resampling + temporal stability testing), and we label it as such. We publish it, caveats included, because we'd rather show you the full picture — including the equity drawdown risk inherent to grid systems — than hide behind a number that only tells part of the story. Independent verification is available on request.</p>
+                        <p class="text-slate-400 text-sm leading-relaxed lang-pt">Não — é uma <strong>análise interna</strong> que rodamos nos nossos próprios produtos usando nossa própria metodologia de auditoria (reamostragem Monte Carlo + teste de estabilidade temporal), e a rotulamos como tal. Publicamos, alertas inclusos, porque preferimos mostrar o quadro completo — incluindo o risco de drawdown de capital inerente a sistemas de grid — a esconder atrás de um número que só conta parte da história. Verificação independente está disponível sob consulta.</p>
                     </div>
                 </div>
             </section>
