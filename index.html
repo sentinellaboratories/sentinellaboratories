@@ -129,6 +129,7 @@
             <div class="flex items-center gap-6">
                 <nav class="hidden md:flex gap-6 text-sm font-semibold uppercase tracking-widest text-slate-400">
                     <a href="#engines" class="hover:text-emerald transition"><span class="lang-en">Algorithms</span><span class="lang-pt">Algoritmos</span></a>
+                    <a href="#robustness" class="hover:text-emerald transition"><span class="lang-en">Robustness</span><span class="lang-pt">Robustez</span></a>
                     <a href="#technology" class="hover:text-emerald transition"><span class="lang-en">Technology</span><span class="lang-pt">Tecnologia</span></a>
                     <a href="#checkout" class="hover:text-emerald transition"><span class="lang-en">Acquire</span><span class="lang-pt">Adquirir</span></a>
                     <a href="#ib-program" class="hover:text-emerald transition"><span class="lang-en">Free Access</span><span class="lang-pt">Acesso Grátis</span></a>
@@ -394,6 +395,81 @@
                         <span class="lang-pt">EURUSD • 2012–2026 • 100% Ticks Reais • Janela de Validação Independente por Motor • Sem Curve-Fitting</span>
                     </span>
                 </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ROBUSTNESS SNAPSHOT ========== -->
+    <section id="robustness" class="py-20 px-4 border-t border-slate-800 bg-[#0B162C]">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-4">
+                <span class="text-emerald text-xs font-bold uppercase tracking-[0.3em]">
+                    <span class="lang-en">QuantumGrid Smart — Flagship Engine</span><span class="lang-pt">QuantumGrid Smart — Motor Flagship</span>
+                </span>
+            </div>
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4 uppercase italic">
+                <span class="lang-en">Robustness <span class="text-emerald">Analysis</span></span>
+                <span class="lang-pt">Análise de <span class="text-emerald">Robustez</span></span>
+            </h2>
+            <p class="text-slate-400 text-center max-w-2xl mx-auto mb-4 text-sm leading-relaxed">
+                <span class="lang-en">2,000-iteration Monte Carlo resampling plus 14-year temporal stability testing on the realized track record. An internal analysis, published with every caveat included — not a third-party certification.</span>
+                <span class="lang-pt">Reamostragem Monte Carlo de 2.000 iterações mais teste de estabilidade temporal de 14 anos sobre o track record realizado. Uma análise interna, publicada com todos os alertas incluídos — não é uma certificação de terceiros.</span>
+            </p>
+
+            <!-- Verdict + KPIs -->
+            <div class="flex flex-col md:flex-row items-center justify-center gap-6 mb-10">
+                <div class="bg-emerald/10 border border-emerald/40 rounded-2xl px-8 py-4 text-center">
+                    <p class="text-emerald text-[10px] font-bold uppercase tracking-[0.3em] mb-1"><span class="lang-en">Verdict</span><span class="lang-pt">Veredito</span></p>
+                    <p class="text-2xl font-black uppercase italic text-white">ROBUST</p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                    <div class="bg-[#060D1A] p-4 rounded-xl border border-slate-800 text-center">
+                        <p class="text-xl font-black mono text-emerald">5.37</p>
+                        <p class="text-[9px] uppercase tracking-widest text-slate-500 mt-1"><span class="lang-en">Profit Factor</span><span class="lang-pt">Fator de Lucro</span></p>
+                    </div>
+                    <div class="bg-[#060D1A] p-4 rounded-xl border border-slate-800 text-center">
+                        <p class="text-xl font-black mono text-white">68.2%</p>
+                        <p class="text-[9px] uppercase tracking-widest text-slate-500 mt-1"><span class="lang-en">Win Rate</span><span class="lang-pt">Taxa de Acerto</span></p>
+                    </div>
+                    <div class="bg-[#060D1A] p-4 rounded-xl border border-slate-800 text-center">
+                        <p class="text-xl font-black mono text-yellow-400">11.52%</p>
+                        <p class="text-[9px] uppercase tracking-widest text-slate-500 mt-1"><span class="lang-en">Max Equity DD</span><span class="lang-pt">Máx. DD Capital</span></p>
+                    </div>
+                    <div class="bg-[#060D1A] p-4 rounded-xl border border-slate-800 text-center">
+                        <p class="text-xl font-black mono text-emerald">0.0%</p>
+                        <p class="text-[9px] uppercase tracking-widest text-slate-500 mt-1"><span class="lang-en">P(loss), MC</span><span class="lang-pt">P(perda), MC</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero charts -->
+            <div class="grid md:grid-cols-2 gap-6 mb-6">
+                <div class="card-gradient p-4 rounded-2xl">
+                    <div class="bg-white rounded-xl p-2 mb-3">
+                        <img src="assets/robustness/equity-curve.png" alt="QuantumGrid Smart 14-year equity curve" class="w-full h-auto rounded" loading="lazy">
+                    </div>
+                    <p class="text-slate-500 text-xs text-center italic"><span class="lang-en">Realized balance — 14-year backtest, EURUSD M15.</span><span class="lang-pt">Saldo realizado — backtest de 14 anos, EURUSD M15.</span></p>
+                </div>
+                <div class="card-gradient p-4 rounded-2xl">
+                    <div class="bg-white rounded-xl p-2 mb-3">
+                        <img src="assets/robustness/mc-simulated-paths.png" alt="Monte Carlo simulated equity paths" class="w-full h-auto rounded" loading="lazy">
+                    </div>
+                    <p class="text-slate-500 text-xs text-center italic"><span class="lang-en">2,000 Monte Carlo resamples of the same trades — edge holds across reordering.</span><span class="lang-pt">2.000 reamostragens Monte Carlo dos mesmos trades — o edge se sustenta na reordenação.</span></p>
+                </div>
+            </div>
+
+            <!-- Grid caveat, compact -->
+            <div class="bg-yellow-500/10 border border-yellow-500/30 rounded-2xl p-5 mb-8 max-w-3xl mx-auto text-center">
+                <p class="text-slate-300 text-sm leading-relaxed">
+                    <span class="lang-en">⚠️ Max <strong>equity</strong> drawdown (11.52%) is 6.7× the max balance drawdown (1.71%), characteristic of grid systems. <strong>Size capital against the equity figure.</strong></span>
+                    <span class="lang-pt">⚠️ O drawdown máximo de <strong>capital líquido</strong> (11,52%) é 6,7× o drawdown máximo de saldo (1,71%), característico de sistemas de grid. <strong>Dimensione capital pela figura de capital líquido.</strong></span>
+                </p>
+            </div>
+
+            <div class="text-center">
+                <a href="quantum_smart_guide.html#robustness" target="_blank" class="inline-flex items-center gap-2 bg-emerald text-black px-8 py-4 rounded-xl font-bold uppercase tracking-widest hover:bg-emerald/90 transition">
+                    <span class="lang-en">See Full Analysis →</span><span class="lang-pt">Ver Análise Completa →</span>
+                </a>
             </div>
         </div>
     </section>
