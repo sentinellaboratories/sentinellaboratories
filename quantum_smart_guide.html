@@ -311,6 +311,21 @@
                     <p class="text-slate-300 text-sm leading-relaxed lang-pt">O drawdown máximo de capital (flutuante) de <strong>11.52%</strong> é 6,7× o drawdown máximo de saldo (1,71%). Isso é característico de sistemas de grid: as estatísticas de trades fechados subestimam o capital real em risco, porque a cesta pode ficar bastante submersa entre níveis de recuperação enquanto a linha de saldo fechado ainda parece lisa. <strong>Dimensione seu capital pela figura de capital líquido (equity), não pela de saldo.</strong></p>
                 </div>
 
+                <!-- Track record charts -->
+                <div class="card-gradient p-6 rounded-2xl mb-6">
+                    <h3 class="text-emerald font-bold uppercase tracking-widest mb-4 text-sm">
+                        <span class="lang-en">📈 Track Record (Realized)</span><span class="lang-pt">📈 Histórico Realizado</span>
+                    </h3>
+                    <div class="bg-white rounded-xl p-3 mb-4">
+                        <img src="assets/robustness/equity-curve.png" alt="QuantumGrid Smart 14-year equity curve" class="w-full h-auto rounded" loading="lazy">
+                    </div>
+                    <p class="text-slate-500 text-xs mb-4 text-center italic"><span class="lang-en">Realized account balance across the full 14-year backtest sequence.</span><span class="lang-pt">Saldo de conta realizado ao longo de toda a sequência de backtest de 14 anos.</span></p>
+                    <div class="bg-white rounded-xl p-3 mb-2">
+                        <img src="assets/robustness/drawdown-profile.png" alt="QuantumGrid Smart drawdown profile" class="w-full h-auto rounded" loading="lazy">
+                    </div>
+                    <p class="text-slate-500 text-xs text-center italic"><span class="lang-en">Balance drawdown depth over the trade sequence — closed-trade view only (see grid caveat above for the equity/floating figure).</span><span class="lang-pt">Profundidade do drawdown de saldo ao longo da sequência de trades — visão apenas de trades fechados (ver alerta de grid acima para a figura de capital/flutuante).</span></p>
+                </div>
+
                 <!-- Monte Carlo detail -->
                 <div class="card-gradient p-6 rounded-2xl mb-6">
                     <h3 class="text-emerald font-bold uppercase tracking-widest mb-3 text-sm">
@@ -338,6 +353,14 @@
                     </div>
                     <p class="text-slate-500 text-xs mt-4 italic lang-en">MC P95 drawdown (2.61%) is a more realistic worst-case figure to size against than the single-run backtest drawdown — it already accounts for a range of trade orderings, not just the one sequence that happened historically.</p>
                     <p class="text-slate-500 text-xs mt-4 italic lang-pt">O drawdown MC P95 (2,61%) é uma referência de pior caso mais realista para dimensionamento do que o drawdown de uma única rodada de backtest — ele já contempla uma faixa de ordenações de trades, não só a sequência que aconteceu historicamente.</p>
+                    <div class="bg-white rounded-xl p-3 mt-4 mb-3">
+                        <img src="assets/robustness/mc-simulated-paths.png" alt="Monte Carlo simulated equity paths" class="w-full h-auto rounded" loading="lazy">
+                    </div>
+                    <p class="text-slate-500 text-xs mb-4 text-center italic"><span class="lang-en">Sample of the 2,000 simulated equity paths. Dashed line = initial deposit.</span><span class="lang-pt">Amostra dos 2.000 caminhos de capital simulados. Linha tracejada = depósito inicial.</span></p>
+                    <div class="bg-white rounded-xl p-3">
+                        <img src="assets/robustness/mc-histograms.png" alt="Monte Carlo net result and drawdown distribution" class="w-full h-auto rounded" loading="lazy">
+                    </div>
+                    <p class="text-slate-500 text-xs mt-2 text-center italic"><span class="lang-en">Distribution of net result (left) and maximum drawdown (right) across all 2,000 simulations.</span><span class="lang-pt">Distribuição do resultado líquido (esquerda) e drawdown máximo (direita) nas 2.000 simulações.</span></p>
                 </div>
 
                 <!-- Temporal stability detail -->
@@ -353,6 +376,18 @@
                         <li class="flex gap-3"><span class="text-emerald font-bold">✓</span> <span class="lang-en"><strong>0 of 1,248 rolling 90-trade windows had negative risk-adjusted return.</strong> No sustained losing regime anywhere in the realized sequence.</span><span class="lang-pt"><strong>0 de 1.248 janelas móveis de 90 trades tiveram retorno ajustado ao risco negativo.</strong> Nenhum regime de perda sustentada em qualquer trecho da sequência realizada.</span></li>
                         <li class="flex gap-3"><span class="text-emerald font-bold">✓</span> <span class="lang-en"><strong>Profit well distributed:</strong> best single month = 9.4% of total profit; top 5 months = 31.1%. Not dependent on a handful of outlier months.</span><span class="lang-pt"><strong>Lucro bem distribuído:</strong> melhor mês único = 9,4% do lucro total; top 5 meses = 31,1%. Não depende de um punhado de meses fora da curva.</span></li>
                     </ul>
+                    <div class="bg-white rounded-xl p-3 mt-5 mb-2">
+                        <img src="assets/robustness/yearly-stability.png" alt="Net P&L per calendar year, 2012 to 2025" class="w-full h-auto rounded" loading="lazy">
+                    </div>
+                    <p class="text-slate-500 text-xs mb-4 text-center italic"><span class="lang-en">Net P&L per calendar year — 14 of 14 years profitable.</span><span class="lang-pt">P&L líquido por ano-calendário — 14 de 14 anos lucrativos.</span></p>
+                    <div class="bg-white rounded-xl p-3 mb-2">
+                        <img src="assets/robustness/rolling-sharpe.png" alt="Rolling 90-trade Sharpe ratio" class="w-full h-auto rounded" loading="lazy">
+                    </div>
+                    <p class="text-slate-500 text-xs mb-4 text-center italic"><span class="lang-en">Risk-adjusted return over a moving 90-trade window. 0 of 1,248 windows negative.</span><span class="lang-pt">Retorno ajustado ao risco numa janela móvel de 90 trades. 0 de 1.248 janelas negativas.</span></p>
+                    <div class="bg-white rounded-xl p-3">
+                        <img src="assets/robustness/profit-concentration.png" alt="Cumulative profit by month" class="w-full h-auto rounded" loading="lazy">
+                    </div>
+                    <p class="text-slate-500 text-xs mt-2 text-center italic"><span class="lang-en">Cumulative realized P/L by month across 164 months — smooth, not dependent on outlier spikes.</span><span class="lang-pt">P/L realizado acumulado por mês ao longo de 164 meses — suave, não dependente de picos isolados.</span></p>
                 </div>
 
                 <!-- Methodology note -->
