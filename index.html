@@ -254,7 +254,7 @@
                             <p class="text-2xl font-bold mono text-white">1.48</p>
                         </div>
                         <div class="bg-[#060D1A] p-4 rounded-xl border border-slate-800">
-                            <p class="text-slate-500 text-[10px] uppercase tracking-widest mb-1">Max Drawdown</p>
+                            <p class="text-slate-500 text-[10px] uppercase tracking-widest mb-1">Max Equity DD</p>
                             <p class="text-2xl font-bold mono text-white">19.04%</p>
                         </div>
                         <div class="bg-[#060D1A] p-4 rounded-xl border border-slate-800">
@@ -287,10 +287,10 @@
                 <!-- QuantumGrid Pro -->
                 <div class="card-gradient rounded-3xl p-8 border-t-4 border-t-emerald hover:shadow-[0_0_30px_rgba(0,245,155,0.15)] transition-all flex flex-col">
                     <h3 class="text-3xl font-black italic tracking-tighter mb-2 uppercase">QUANTUM<span class="text-emerald">GRID PRO</span></h3>
-                    <p class="text-slate-400 text-sm font-bold uppercase tracking-widest mb-6">The Sniper • Prop Firm Ready</p>
+                    <p class="text-slate-400 text-sm font-bold uppercase tracking-widest mb-6">The Sniper • Selective Entries</p>
                     <p class="text-slate-300 text-sm leading-relaxed mb-6 min-h-[96px]">
-                        <span class="lang-en">Surgical precision algorithm with institutional-grade risk control. Proprietary dual-confirmation entry system waits for multiple independent signals to converge before executing. Adaptive volatility-based position scaling keeps drawdown at levels compatible with funded account challenges.</span>
-                        <span class="lang-pt">Algoritmo de precisão cirúrgica com controle de risco de nível institucional. Sistema proprietário de entrada com dupla confirmação aguarda convergência de múltiplos sinais independentes antes de executar. Escalamento adaptativo baseado em volatilidade mantém o drawdown em níveis compatíveis com desafios de contas financiadas.</span>
+                        <span class="lang-en">Surgical precision algorithm with institutional-grade risk control. Proprietary dual-confirmation entry system waits for multiple independent signals to converge before executing. Adaptive volatility-based position scaling keeps drawdown controlled through a hard drawdown lock.</span>
+                        <span class="lang-pt">Algoritmo de precisão cirúrgica com controle de risco de nível institucional. Sistema proprietário de entrada com dupla confirmação aguarda convergência de múltiplos sinais independentes antes de executar. Escalamento adaptativo baseado em volatilidade mantém o drawdown controlado por meio de uma trava de drawdown.</span>
                     </p>
                     
                     <a href="quantum_guide.html" target="_blank" class="text-emerald hover:text-white text-xs font-bold uppercase tracking-widest transition-colors mb-8 inline-block">
@@ -303,7 +303,7 @@
                             <p class="text-2xl font-bold mono text-emerald">2.37</p>
                         </div>
                         <div class="bg-[#060D1A] p-4 rounded-xl border border-slate-800">
-                            <p class="text-slate-500 text-[10px] uppercase tracking-widest mb-1">Max Drawdown</p>
+                            <p class="text-slate-500 text-[10px] uppercase tracking-widest mb-1">Max Equity DD</p>
                             <p class="text-2xl font-bold mono text-emerald">13.81%</p>
                         </div>
                         <div class="bg-[#060D1A] p-4 rounded-xl border border-slate-800">
@@ -355,7 +355,7 @@
                             <p class="text-2xl font-bold mono text-emerald">5.37</p>
                         </div>
                         <div class="bg-[#060D1A] p-4 rounded-xl border border-slate-800">
-                            <p class="text-slate-500 text-[10px] uppercase tracking-widest mb-1">Max Drawdown</p>
+                            <p class="text-slate-500 text-[10px] uppercase tracking-widest mb-1">Relative Equity DD</p>
                             <p class="text-2xl font-bold mono text-emerald">12.94%</p>
                         </div>
                         <div class="bg-[#060D1A] p-4 rounded-xl border border-slate-800">
@@ -391,8 +391,8 @@
                 <div class="inline-flex items-center gap-3 bg-[#060D1A] px-6 py-3 rounded-full border border-slate-800">
                     <span class="text-emerald text-lg">✓</span>
                     <span class="text-slate-400 text-xs font-bold uppercase tracking-widest">
-                        <span class="lang-en">EURUSD • 2012–2026 • 100% Real Ticks • Independent Validation Window Per Engine • No Curve-Fitting</span>
-                        <span class="lang-pt">EURUSD • 2012–2026 • 100% Ticks Reais • Janela de Validação Independente por Motor • Sem Curve-Fitting</span>
+                        <span class="lang-en">EURUSD • 2012–2026 • 100% Real Ticks • 14-Year Backtest</span>
+                        <span class="lang-pt">EURUSD • 2012–2026 • 100% Ticks Reais • Backtest de 14 anos</span>
                     </span>
                 </div>
             </div>
@@ -437,7 +437,7 @@
                     </div>
                     <div class="bg-[#060D1A] p-4 rounded-xl border border-slate-800 text-center">
                         <p class="text-xl font-black mono text-emerald">0.0%</p>
-                        <p class="text-[9px] uppercase tracking-widest text-slate-500 mt-1"><span class="lang-en">P(loss), MC</span><span class="lang-pt">P(perda), MC</span></p>
+                        <p class="text-[9px] uppercase tracking-widest text-slate-500 mt-1"><span class="lang-en">P(loss), MC*</span><span class="lang-pt">P(perda), MC*</span></p>
                     </div>
                 </div>
             </div>
@@ -461,8 +461,8 @@
             <!-- Grid caveat, compact -->
             <div class="bg-yellow-500/10 border border-yellow-500/30 rounded-2xl p-5 mb-8 max-w-3xl mx-auto text-center">
                 <p class="text-slate-300 text-sm leading-relaxed">
-                    <span class="lang-en">⚠️ Max <strong>equity</strong> drawdown (11.52%) is 6.7× the max balance drawdown (1.71%), characteristic of grid systems. <strong>Size capital against the equity figure.</strong></span>
-                    <span class="lang-pt">⚠️ O drawdown máximo de <strong>capital líquido</strong> (11,52%) é 6,7× o drawdown máximo de saldo (1,71%), característico de sistemas de grid. <strong>Dimensione capital pela figura de capital líquido.</strong></span>
+                    <span class="lang-en">⚠️ Max <strong>equity</strong> drawdown (11.52%) is 6.7× the max balance drawdown (1.71%), characteristic of grid systems. <strong>Size capital against the equity figure.</strong> *Monte Carlo resamples closed trades only (2,000 resamples); it does not capture floating drawdown. Parameters were selected on the same history shown (in-sample).</span>
+                    <span class="lang-pt">⚠️ O drawdown máximo de <strong>capital líquido</strong> (11,52%) é 6,7× o drawdown máximo de saldo (1,71%), característico de sistemas de grid. <strong>Dimensione capital pela figura de capital líquido.</strong> *O Monte Carlo reamostra apenas trades fechados (2.000 reamostragens); não captura drawdown flutuante. Os parâmetros foram escolhidos sobre o mesmo histórico exibido (in-sample).</span>
                 </p>
             </div>
 
@@ -500,8 +500,8 @@
                     <h3 class="text-emerald font-bold uppercase tracking-widest mb-3 text-sm flex items-center gap-2">
                         <span class="text-xl">⏳</span> <span class="lang-en">Crisis-Tested, Years of Data</span><span class="lang-pt">Testado em Crises, Anos de Dados</span>
                     </h3>
-                    <p class="text-slate-400 text-sm leading-relaxed lang-en">Every algorithm must survive history before earning your trust. SentinelFX and QuantumGrid Pro are validated across 7 years of real-tick data (2019–2026); QuantumGrid Smart across 14 years (2012–2026) — all encompassing every major market regime including the 2020 crash and 2022 rate shock. No curve-fitting. Live performance is independently tracked on MyFxBook and Forex Factory.</p>
-                    <p class="text-slate-400 text-sm leading-relaxed lang-pt">Todo algoritmo precisa sobreviver à história antes de ganhar sua confiança. SentinelFX e QuantumGrid Pro são validados em 7 anos de dados reais tick-a-tick (2019–2026); QuantumGrid Smart em 14 anos (2012–2026) — todos cobrindo os principais regimes de mercado, incluindo o crash de 2020 e o choque de juros de 2022. Sem curve-fitting. Performance live é monitorada de forma independente no MyFxBook e Forex Factory.</p>
+                    <p class="text-slate-400 text-sm leading-relaxed lang-en">Every algorithm must be tested against history before earning your trust. SentinelFX and QuantumGrid Pro are backtested on 7 years of real-tick data (2019–2026); QuantumGrid Smart across 14 years (2012–2026) — all encompassing every major market regime including the 2020 crash and 2022 rate shock. Backtests are historical simulations and do not guarantee future results. Live performance is tracked on MyFxBook and Forex Factory.</p>
+                    <p class="text-slate-400 text-sm leading-relaxed lang-pt">Todo algoritmo precisa ser testado contra o histórico antes de ganhar sua confiança. SentinelFX e QuantumGrid Pro foram testados (backtest) em 7 anos de dados reais tick-a-tick (2019–2026); QuantumGrid Smart em 14 anos (2012–2026) — todos cobrindo os principais regimes de mercado, incluindo o crash de 2020 e o choque de juros de 2022. Backtests são simulações históricas e não garantem resultados futuros. Performance live é monitorada no MyFxBook e Forex Factory.</p>
                 </div>
             </div>
         </div>
@@ -514,8 +514,12 @@
                 <span class="lang-en">Acquire Your License</span><span class="lang-pt">Adquira Sua Licença</span>
             </h2>
             <p class="text-slate-500 text-sm text-center mb-16 uppercase tracking-widest font-bold">
-                <span class="lang-en">Early Adopter Pricing • Limited Spots</span>
-                <span class="lang-pt">Preço de Lançamento • Vagas Limitadas</span>
+                <span class="lang-en">Launch Pricing</span>
+                <span class="lang-pt">Preço de Lançamento</span>
+            </p>
+            <p class="text-slate-400 text-xs text-center -mt-12 mb-16">
+                <span class="lang-en">7-day refund on direct purchases · <a href="terms.html" class="text-emerald hover:underline">Terms &amp; Refund Policy</a></span>
+                <span class="lang-pt">Reembolso em 7 dias na compra direta · <a href="terms.html" class="text-emerald hover:underline">Termos e Política de Reembolso</a></span>
             </p>
             
             <!-- SentinelFX Pricing Row -->
@@ -527,13 +531,12 @@
                     <!-- Direct Purchase -->
                     <div class="card-gradient p-8 rounded-2xl border-2 border-emerald/50 relative hover:border-emerald transition-all">
                         <div class="pricing-badge bg-emerald text-black">
-                            <span class="lang-en">50% OFF</span><span class="lang-pt">50% OFF</span>
+                            <span class="lang-en">LAUNCH PRICE</span><span class="lang-pt">PREÇO DE LANÇAMENTO</span>
                         </div>
                         <p class="text-emerald text-[10px] font-bold uppercase tracking-widest mb-4">
                             <span class="lang-en">Direct Purchase</span><span class="lang-pt">Compra Direta</span>
                         </p>
                         <div class="flex items-baseline gap-2 mb-1">
-                            <span class="text-xl text-slate-600 price-old mono font-bold">$299</span>
                             <span class="text-5xl font-black mono">$149</span>
                             <span class="text-sm text-slate-500 italic">USD</span>
                         </div>
@@ -582,19 +585,18 @@
             <!-- QuantumGrid Pro Pricing Row -->
             <div class="mb-16">
                 <h3 class="text-2xl font-black italic uppercase mb-2 text-center">QUANTUM<span class="text-emerald">GRID PRO</span></h3>
-                <p class="text-slate-500 text-xs font-bold uppercase tracking-widest mb-8 text-center">The Sniper • Prop Firm Ready</p>
+                <p class="text-slate-500 text-xs font-bold uppercase tracking-widest mb-8 text-center">The Sniper • Selective Entries</p>
                 
                 <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
                     <!-- Direct Purchase -->
                     <div class="card-gradient p-8 rounded-2xl border-2 border-emerald/50 relative hover:border-emerald transition-all">
                         <div class="pricing-badge bg-emerald text-black">
-                            <span class="lang-en">50% OFF</span><span class="lang-pt">50% OFF</span>
+                            <span class="lang-en">LAUNCH PRICE</span><span class="lang-pt">PREÇO DE LANÇAMENTO</span>
                         </div>
                         <p class="text-emerald text-[10px] font-bold uppercase tracking-widest mb-4">
                             <span class="lang-en">Direct Purchase</span><span class="lang-pt">Compra Direta</span>
                         </p>
                         <div class="flex items-baseline gap-2 mb-1">
-                            <span class="text-xl text-slate-600 price-old mono font-bold">$399</span>
                             <span class="text-5xl font-black mono">$199</span>
                             <span class="text-sm text-slate-500 italic">USD</span>
                         </div>
@@ -604,7 +606,7 @@
                         <div class="space-y-2 mb-8 text-slate-300 text-sm">
                             <p>✅ <span class="lang-en">Lifetime License (MT5)</span><span class="lang-pt">Licença Vitalícia (MT5)</span></p>
                             <p>✅ <span class="lang-en">Any broker supported</span><span class="lang-pt">Qualquer corretora</span></p>
-                            <p>✅ <span class="lang-en">Prop firm optimized setup</span><span class="lang-pt">Setup otimizado para prop firms</span></p>
+                            <p>✅ <span class="lang-en">Hard drawdown lock</span><span class="lang-pt">Trava de drawdown</span></p>
                             <p>✅ <span class="lang-en">Premium dashboard</span><span class="lang-pt">Dashboard premium</span></p>
                         </div>
                         <a href="https://buy.stripe.com/eVq00cgaV5hwcaV9Js1B601" target="_blank" class="block w-full bg-emerald text-black py-3 rounded-xl font-bold uppercase tracking-widest text-center text-sm hover:bg-emerald/90 transition mb-2">
@@ -649,13 +651,12 @@
                     <!-- Direct Purchase -->
                     <div class="card-gradient p-8 rounded-2xl border-2 border-emerald/50 relative hover:border-emerald transition-all">
                         <div class="pricing-badge bg-emerald text-black">
-                            <span class="lang-en">50% OFF</span><span class="lang-pt">50% OFF</span>
+                            <span class="lang-en">LAUNCH PRICE</span><span class="lang-pt">PREÇO DE LANÇAMENTO</span>
                         </div>
                         <p class="text-emerald text-[10px] font-bold uppercase tracking-widest mb-4">
                             <span class="lang-en">Direct Purchase</span><span class="lang-pt">Compra Direta</span>
                         </p>
                         <div class="flex items-baseline gap-2 mb-1">
-                            <span class="text-xl text-slate-600 price-old mono font-bold">$499</span>
                             <span class="text-5xl font-black mono">$249</span>
                             <span class="text-sm text-slate-500 italic">USD</span>
                         </div>
@@ -782,8 +783,8 @@
                         <span class="faq-arrow text-slate-500 text-xl">▼</span>
                     </summary>
                     <div class="px-6 pb-6 text-slate-400 text-sm leading-relaxed">
-                        <span class="lang-en">For <strong>Direct Purchase</strong>, any MetaTrader 5 broker with a Hedging account works. For <strong>IB/Free Access</strong>, you need an Exness account opened through our partner link. We recommend Exness Standard Cent accounts for initial testing and Standard accounts for larger capital.</span>
-                        <span class="lang-pt">Para <strong>Compra Direta</strong>, qualquer corretora MetaTrader 5 com conta Hedging funciona. Para <strong>Acesso Grátis via IB</strong>, você precisa de uma conta Exness aberta pelo nosso link de parceiro. Recomendamos contas Standard Cent para testes iniciais e Standard para capital maior.</span>
+                        <span class="lang-en">For <strong>Direct Purchase</strong>, any MetaTrader 5 broker works. QuantumGrid Smart runs on Hedging or Netting accounts (validated on Hedging); SentinelFX and QuantumGrid Pro require a Hedging account. For <strong>IB/Free Access</strong>, you need an Exness account opened through our partner link. We recommend Exness Standard Cent accounts for initial testing and Standard accounts for larger capital.</span>
+                        <span class="lang-pt">Para <strong>Compra Direta</strong>, qualquer corretora MetaTrader 5 funciona. O QuantumGrid Smart roda em conta Hedging ou Netting (validado em Hedging); SentinelFX e QuantumGrid Pro exigem conta Hedging. Para <strong>Acesso Grátis via IB</strong>, você precisa de uma conta Exness aberta pelo nosso link de parceiro. Recomendamos contas Standard Cent para testes iniciais e Standard para capital maior.</span>
                     </div>
                 </details>
 
@@ -793,8 +794,8 @@
                         <span class="faq-arrow text-slate-500 text-xl">▼</span>
                     </summary>
                     <div class="px-6 pb-6 text-slate-400 text-sm leading-relaxed">
-                        <span class="lang-en"><strong>SentinelFX</strong> if you want aggressive, continuous market participation. <strong>QuantumGrid Pro</strong> if you want selective, prop-firm-compatible entries with tighter drawdown. <strong>QuantumGrid Smart</strong> — our flagship — if you want the most rigorously validated engine (14 years of data) with the highest Profit Factor and Recovery Factor in the lineup. Not sure? Message our Telegram bot and we'll help you decide based on your capital and risk tolerance.</span>
-                        <span class="lang-pt"><strong>SentinelFX</strong> se você quer participação agressiva e contínua no mercado. <strong>QuantumGrid Pro</strong> se você quer entradas seletivas, compatíveis com prop firms, com drawdown mais controlado. <strong>QuantumGrid Smart</strong> — nosso flagship — se você quer o motor mais rigorosamente validado (14 anos de dados) com o maior Profit Factor e Recovery Factor da linha. Não tem certeza? Fale com nosso bot no Telegram e ajudamos você a decidir com base no seu capital e tolerância a risco.</span>
+                        <span class="lang-en"><strong>SentinelFX</strong> if you want aggressive, continuous market participation. <strong>QuantumGrid Pro</strong> if you want selective entries with a drawdown lock. <strong>QuantumGrid Smart</strong> — our flagship — if you want the longest backtest history (14 years of data) with the highest Profit Factor and Recovery Factor in the lineup. Not sure? Message our Telegram bot and we'll help you decide based on your capital and risk tolerance.</span>
+                        <span class="lang-pt"><strong>SentinelFX</strong> se você quer participação agressiva e contínua no mercado. <strong>QuantumGrid Pro</strong> se você quer entradas seletivas com trava de drawdown. <strong>QuantumGrid Smart</strong> — nosso flagship — se você quer o maior histórico de backtest (14 anos de dados) com o maior Profit Factor e Recovery Factor da linha. Não tem certeza? Fale com nosso bot no Telegram e ajudamos você a decidir com base no seu capital e tolerância a risco.</span>
                     </div>
                 </details>
 
@@ -864,6 +865,7 @@
             
             <div class="flex justify-center gap-6 mb-8 flex-wrap">
                 <a href="https://t.me/sentinellabs_bot" target="_blank" class="text-slate-500 hover:text-emerald transition text-sm font-bold uppercase tracking-widest">Telegram</a>
+                <a href="terms.html" class="text-slate-500 hover:text-emerald transition text-sm font-bold uppercase tracking-widest">Terms</a>
                 <a href="https://www.myfxbook.com/members/SentinelLabs" target="_blank" class="text-slate-500 hover:text-emerald transition text-sm font-bold uppercase tracking-widest">MyFxBook</a>
                 <a href="https://www.forexfactory.com/sentinellabs" target="_blank" class="text-slate-500 hover:text-emerald transition text-sm font-bold uppercase tracking-widest">Forex Factory</a>
                 <a href="#engines" class="text-slate-500 hover:text-emerald transition text-sm font-bold uppercase tracking-widest">
