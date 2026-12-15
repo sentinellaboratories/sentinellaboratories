@@ -355,7 +355,7 @@
                             <p class="text-2xl font-bold mono text-emerald">5.37</p>
                         </div>
                         <div class="bg-[#060D1A] p-4 rounded-xl border border-slate-800">
-                            <p class="text-slate-500 text-[10px] uppercase tracking-widest mb-1">Relative Equity DD</p>
+                            <p class="text-slate-500 text-[10px] uppercase tracking-widest mb-1">Max Equity DD (relative)</p>
                             <p class="text-2xl font-bold mono text-emerald">12.94%</p>
                         </div>
                         <div class="bg-[#060D1A] p-4 rounded-xl border border-slate-800">
@@ -375,14 +375,15 @@
                             <p class="text-sm font-bold mono text-slate-300">2.55</p>
                         </div>
                         <div class="bg-[#060D1A] p-3 rounded-lg border border-slate-800/50 text-center">
-                            <p class="text-slate-600 text-[9px] uppercase tracking-widest">Max EqDD</p>
-                            <p class="text-sm font-bold mono text-slate-300">11.52%</p>
+                            <p class="text-slate-600 text-[9px] uppercase tracking-widest">Trades</p>
+                            <p class="text-sm font-bold mono text-slate-300">1,337</p>
                         </div>
                         <div class="bg-[#060D1A] p-3 rounded-lg border border-slate-800/50 text-center">
-                            <p class="text-slate-600 text-[9px] uppercase tracking-widest">Balance DD</p>
+                            <p class="text-slate-600 text-[9px] uppercase tracking-widest">Max Balance DD (relative)</p>
                             <p class="text-sm font-bold mono text-slate-300">2.78%</p>
                         </div>
                     </div>
+                    <p class="text-slate-600 text-[10px] text-center mt-3"><span class="lang-en">All figures: 14-year backtest, EURUSD M15, MT5 relative drawdown.</span><span class="lang-pt">Todos os números: backtest de 14 anos, EURUSD M15, drawdown relativo do MT5.</span></p>
                 </div>
             </div>
 
@@ -432,8 +433,8 @@
                         <p class="text-[9px] uppercase tracking-widest text-slate-500 mt-1"><span class="lang-en">Win Rate</span><span class="lang-pt">Taxa de Acerto</span></p>
                     </div>
                     <div class="bg-[#060D1A] p-4 rounded-xl border border-slate-800 text-center">
-                        <p class="text-xl font-black mono text-yellow-400">11.52%</p>
-                        <p class="text-[9px] uppercase tracking-widest text-slate-500 mt-1"><span class="lang-en">Max Equity DD</span><span class="lang-pt">Máx. DD Capital</span></p>
+                        <p class="text-xl font-black mono text-yellow-400">12.94%</p>
+                        <p class="text-[9px] uppercase tracking-widest text-slate-500 mt-1"><span class="lang-en">Max Equity DD (relative)</span><span class="lang-pt">Máx. DD Capital (relativo)</span></p>
                     </div>
                     <div class="bg-[#060D1A] p-4 rounded-xl border border-slate-800 text-center">
                         <p class="text-xl font-black mono text-emerald">0.0%</p>
@@ -461,8 +462,8 @@
             <!-- Grid caveat, compact -->
             <div class="bg-yellow-500/10 border border-yellow-500/30 rounded-2xl p-5 mb-8 max-w-3xl mx-auto text-center">
                 <p class="text-slate-300 text-sm leading-relaxed">
-                    <span class="lang-en">⚠️ Max <strong>equity</strong> drawdown (11.52%) is 6.7× the max balance drawdown (1.71%), characteristic of grid systems. <strong>Size capital against the equity figure.</strong> *Monte Carlo resamples closed trades only (2,000 resamples); it does not capture floating drawdown. Parameters were selected on the same history shown (in-sample).</span>
-                    <span class="lang-pt">⚠️ O drawdown máximo de <strong>capital líquido</strong> (11,52%) é 6,7× o drawdown máximo de saldo (1,71%), característico de sistemas de grid. <strong>Dimensione capital pela figura de capital líquido.</strong> *O Monte Carlo reamostra apenas trades fechados (2.000 reamostragens); não captura drawdown flutuante. Os parâmetros foram escolhidos sobre o mesmo histórico exibido (in-sample).</span>
+                    <span class="lang-en">⚠️ Max <strong>equity</strong> (floating) drawdown (12.94%) is about 4.7× the max balance drawdown (2.78%), characteristic of grid systems. <strong>Size your lot against the equity figure.</strong> *Monte Carlo resamples closed trades only (2,000 resamples); it does not capture floating drawdown. Parameters were selected on the same history shown (in-sample). All drawdown figures: MT5 relative drawdown.</span>
+                    <span class="lang-pt">⚠️ O drawdown máximo de <strong>capital líquido</strong> (flutuante) (12,94%) é cerca de 4,7× o drawdown máximo de saldo (2,78%), característico de sistemas de grid. <strong>Dimensione seu lote pela figura de capital líquido.</strong> *O Monte Carlo reamostra apenas trades fechados (2.000 reamostragens); não captura drawdown flutuante. Os parâmetros foram escolhidos sobre o mesmo histórico exibido (in-sample). Todos os drawdowns: drawdown relativo do MT5.</span>
                 </p>
             </div>
 
@@ -739,8 +740,8 @@
                             <span class="lang-en">Open & Fund your Exness Account</span><span class="lang-pt">Abra e Deposite na sua Conta Exness</span>
                         </h3>
                         <p class="text-slate-400 text-sm leading-relaxed">
-                            <span class="lang-en">Register on Exness using our link. Open a <strong>Standard Cent</strong> or <strong>Standard</strong> account (Hedging mode). Deposit your trading capital. Send us your MT5 account number via the Telegram bot.</span>
-                            <span class="lang-pt">Registre-se na Exness usando nosso link. Abra uma conta <strong>Standard Cent</strong> ou <strong>Standard</strong> (modo Hedging). Deposite seu capital. Envie seu número de conta MT5 pelo bot do Telegram.</span>
+                            <span class="lang-en">Register on Exness using our link. Open a <strong>Standard Cent</strong> or <strong>Standard</strong> account. Choose Hedging mode if you plan to run SentinelFX or QuantumGrid Pro. QuantumGrid Smart works in either mode. Deposit your trading capital. Send us your MT5 account number via the Telegram bot.</span>
+                            <span class="lang-pt">Registre-se na Exness usando nosso link. Abra uma conta <strong>Standard Cent</strong> ou <strong>Standard</strong>. Escolha o modo Hedging se for rodar o SentinelFX ou o QuantumGrid Pro. O QuantumGrid Smart funciona nos dois modos. Deposite seu capital. Envie seu número de conta MT5 pelo bot do Telegram.</span>
                         </p>
                     </div>
                 </div>
