@@ -154,7 +154,7 @@
                     </ol>
                     <div class="mt-8 p-4 bg-emerald/10 border border-emerald/30 rounded-xl">
                         <p class="text-emerald text-sm font-bold uppercase tracking-wider mb-1"><span class="lang-en">💡 Recommended Setup</span><span class="lang-pt">💡 Setup Recomendado</span></p>
-                        <p class="text-slate-300 text-sm"><span class="lang-en">EURUSD, M15 timeframe, any account type (hedging not required), 1:100 leverage. The included <code>.set</code> file contains all validated parameters from the 14-year backtest.</span><span class="lang-pt">EURUSD, timeframe M15, qualquer tipo de conta (hedging não obrigatório), alavancagem 1:100. O arquivo <code>.set</code> incluído contém todos os parâmetros validados do backtest de 14 anos.</span></p>
+                        <p class="text-slate-300 text-sm"><span class="lang-en">EURUSD, M15 timeframe, Hedging or Netting account (validated on Hedging), 1:100 leverage. The included <code>.set</code> file contains all validated parameters from the 14-year backtest.</span><span class="lang-pt">EURUSD, timeframe M15, conta Hedging ou Netting (validado em Hedging), alavancagem 1:100. O arquivo <code>.set</code> incluído contém todos os parâmetros validados do backtest de 14 anos.</span></p>
                     </div>
                     <div class="mt-4 p-4 bg-yellow-500/10 border border-yellow-500/30 rounded-xl">
                         <p class="text-yellow-400 text-sm font-bold uppercase tracking-wider mb-1"><span class="lang-en">⚠️ License Alert</span><span class="lang-pt">⚠️ Alerta de Licença</span></p>
@@ -293,12 +293,12 @@
                         <p class="text-[10px] uppercase tracking-widest text-slate-500 mt-1"><span class="lang-en">Win Rate</span><span class="lang-pt">Taxa de Acerto</span></p>
                     </div>
                     <div class="card-gradient p-4 rounded-xl text-center">
-                        <p class="text-2xl font-black text-yellow-400 mono">11.52%</p>
-                        <p class="text-[10px] uppercase tracking-widest text-slate-500 mt-1"><span class="lang-en">Max Equity DD</span><span class="lang-pt">Máx. DD Capital</span></p>
+                        <p class="text-2xl font-black text-yellow-400 mono">12.94%</p>
+                        <p class="text-[10px] uppercase tracking-widest text-slate-500 mt-1"><span class="lang-en">Max Equity DD (relative)</span><span class="lang-pt">Máx. DD Capital (relativo)</span></p>
                     </div>
                     <div class="card-gradient p-4 rounded-xl text-center">
                         <p class="text-2xl font-black text-emerald mono">0.0%</p>
-                        <p class="text-[10px] uppercase tracking-widest text-slate-500 mt-1"><span class="lang-en">P(loss), MC</span><span class="lang-pt">P(perda), MC</span></p>
+                        <p class="text-[10px] uppercase tracking-widest text-slate-500 mt-1"><span class="lang-en">P(loss), MC*</span><span class="lang-pt">P(perda), MC*</span></p>
                     </div>
                 </div>
 
@@ -307,8 +307,8 @@
                     <p class="text-yellow-400 text-xs font-bold uppercase tracking-widest mb-2">
                         <span class="lang-en">⚠️ Read This Before the Rest</span><span class="lang-pt">⚠️ Leia Isto Antes do Resto</span>
                     </p>
-                    <p class="text-slate-300 text-sm leading-relaxed lang-en">Max equity (floating) drawdown of <strong>11.52%</strong> is 6.7× the max balance drawdown (1.71%). This is characteristic of grid systems: closed-trade statistics understate true capital-at-risk, because the basket can sit deep underwater between recovery levels while the closed-balance line still looks smooth. <strong>Size your capital against the equity figure, not the balance figure.</strong></p>
-                    <p class="text-slate-300 text-sm leading-relaxed lang-pt">O drawdown máximo de capital (flutuante) de <strong>11.52%</strong> é 6,7× o drawdown máximo de saldo (1,71%). Isso é característico de sistemas de grid: as estatísticas de trades fechados subestimam o capital real em risco, porque a cesta pode ficar bastante submersa entre níveis de recuperação enquanto a linha de saldo fechado ainda parece lisa. <strong>Dimensione seu capital pela figura de capital líquido (equity), não pela de saldo.</strong></p>
+                    <p class="text-slate-300 text-sm leading-relaxed lang-en">Max equity (floating) drawdown (<strong>12.94%</strong>) is about 4.7× the max balance drawdown (2.78%). This is characteristic of grid systems: closed-trade statistics understate true capital-at-risk, because the basket can sit deep underwater between recovery levels while the closed-balance line still looks smooth. <strong>Size your lot against the equity figure, not the balance figure.</strong> All figures: 14-year backtest, EURUSD M15, MT5 relative drawdown. *Monte Carlo resamples closed trades only; it does not capture floating drawdown.</p>
+                    <p class="text-slate-300 text-sm leading-relaxed lang-pt">O drawdown máximo de capital (flutuante) (<strong>12,94%</strong>) é cerca de 4,7× o drawdown máximo de saldo (2,78%). Isso é característico de sistemas de grid: as estatísticas de trades fechados subestimam o capital real em risco, porque a cesta pode ficar bastante submersa entre níveis de recuperação enquanto a linha de saldo fechado ainda parece lisa. <strong>Dimensione seu lote pela figura de capital líquido (equity), não pela de saldo.</strong> Todos os números: backtest de 14 anos, EURUSD M15, drawdown relativo do MT5. *O Monte Carlo reamostra apenas trades fechados; não captura drawdown flutuante.</p>
                 </div>
 
                 <!-- Track record charts -->
@@ -344,15 +344,15 @@
                         </div>
                         <div class="bg-[#060D1A] rounded-xl p-3">
                             <p class="text-emerald font-bold mono">2.61%</p>
-                            <p class="text-[10px] text-slate-500 uppercase mt-1"><span class="lang-en">MC P95 Drawdown</span><span class="lang-pt">MC P95 Drawdown</span></p>
+                            <p class="text-[10px] text-slate-500 uppercase mt-1"><span class="lang-en">MC P95 Balance DD</span><span class="lang-pt">MC P95 DD de Saldo</span></p>
                         </div>
                         <div class="bg-[#060D1A] rounded-xl p-3">
                             <p class="text-white font-bold mono">6.14%</p>
-                            <p class="text-[10px] text-slate-500 uppercase mt-1"><span class="lang-en">Worst Observed DD</span><span class="lang-pt">Pior DD Observado</span></p>
+                            <p class="text-[10px] text-slate-500 uppercase mt-1"><span class="lang-en">Worst MC Balance DD</span><span class="lang-pt">Pior DD de Saldo MC</span></p>
                         </div>
                     </div>
-                    <p class="text-slate-500 text-xs mt-4 italic lang-en">MC P95 drawdown (2.61%) is a more realistic worst-case figure to size against than the single-run backtest drawdown — it already accounts for a range of trade orderings, not just the one sequence that happened historically.</p>
-                    <p class="text-slate-500 text-xs mt-4 italic lang-pt">O drawdown MC P95 (2,61%) é uma referência de pior caso mais realista para dimensionamento do que o drawdown de uma única rodada de backtest — ele já contempla uma faixa de ordenações de trades, não só a sequência que aconteceu historicamente.</p>
+                    <p class="text-slate-500 text-xs mt-4 italic lang-en">MC P95 balance drawdown (2.61%): 95th percentile of closed-trade drawdown across 2,000 resamples of 1,337 trades. It does not include floating drawdown, so size against the 12.94% equity figure.</p>
+                    <p class="text-slate-500 text-xs mt-4 italic lang-pt">Drawdown de saldo MC P95 (2,61%): percentil 95 do drawdown de trades fechados em 2.000 reamostragens de 1.337 trades. Não inclui o drawdown flutuante, então dimensione pela figura de capital líquido de 12,94%.</p>
                     <div class="bg-white rounded-xl p-3 mt-4 mb-3">
                         <img src="assets/robustness/mc-simulated-paths.png" alt="Monte Carlo simulated equity paths" class="w-full h-auto rounded" loading="lazy">
                     </div>
@@ -444,8 +444,8 @@
                         <span class="lang-pt">Pronto para <span class="text-emerald">Começar</span>?</span>
                     </h3>
                     <p class="text-slate-400 text-sm mb-8 max-w-lg mx-auto">
-                        <span class="lang-en">Get QuantumGrid Smart with 50% Early Adopter discount or receive it for free via our IB partner program.</span>
-                        <span class="lang-pt">Adquira o QuantumGrid Smart com 50% de desconto de lançamento ou receba gratuitamente pelo nosso programa IB.</span>
+                        <span class="lang-en">Get QuantumGrid Smart at the launch price of $249, or receive it for free via our IB partner program.</span>
+                        <span class="lang-pt">Adquira o QuantumGrid Smart pelo preço de lançamento de $249, ou receba gratuitamente pelo nosso programa IB.</span>
                     </p>
                     <div class="flex flex-wrap justify-center gap-4">
                         <a href="index.html#checkout" class="bg-emerald text-black px-8 py-3 rounded-xl font-bold uppercase tracking-widest hover:bg-emerald/90 transition">
