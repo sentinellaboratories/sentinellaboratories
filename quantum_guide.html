@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>QuantumGrid Pro | Official User Guide</title>
-    <meta name="description" content="Complete installation guide and technical documentation for QuantumGrid Pro, a precision grid algorithm for MetaTrader 5 with the risk controls prop firms usually require.">
+    <meta name="description" content="Complete installation guide and technical documentation for QuantumGrid Pro, a precision grid algorithm for MetaTrader 5 with a total drawdown lock and a cap on grid positions.">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
     <style>
@@ -88,8 +88,8 @@
                 <span class="lang-en">Mastering</span><span class="lang-pt">Dominando o</span> QUANTUM<span class="text-emerald italic">GRID</span>
             </h1>
             <p class="text-slate-400 text-lg mb-4 max-w-2xl mx-auto font-light leading-relaxed">
-                <span class="lang-en">Complete technical guide for QuantumGrid Pro. It includes the risk controls prop firms usually require, but it has not been tested against any prop firm challenge. Learn how to configure precision entries, adaptive scaling, and strict drawdown failsafes.</span>
-                <span class="lang-pt">Guia técnico completo do QuantumGrid Pro. Ele traz os controles de risco que as mesas proprietárias costumam exigir, mas não foi testado em nenhum desafio de mesa proprietária. Aprenda a configurar entradas de precisão, escalamento adaptativo e travas rigorosas de drawdown.</span>
+                <span class="lang-en">Complete technical guide for QuantumGrid Pro. Learn how to configure precision entries, adaptive scaling, and strict drawdown failsafes.</span>
+                <span class="lang-pt">Guia técnico completo do QuantumGrid Pro. Aprenda a configurar entradas de precisão, escalamento adaptativo e travas rigorosas de drawdown.</span>
             </p>
             <div class="inline-flex items-center gap-3 bg-[#060D1A] px-4 py-2 rounded-full border border-slate-800 mt-4">
                 <span class="text-emerald text-sm">✓</span>
@@ -112,7 +112,7 @@
                 <a href="#dashboard" class="block py-2 hover:text-white transition"><span class="lang-en">2. Precision HUD</span><span class="lang-pt">2. Painel de Precisão</span></a>
                 <a href="#indicators" class="block py-2 hover:text-white transition"><span class="lang-en">3. Entry Logic</span><span class="lang-pt">3. Lógica de Entrada</span></a>
                 <a href="#dynamic" class="block py-2 hover:text-white transition"><span class="lang-en">4. Adaptive Scaling</span><span class="lang-pt">4. Escalamento Adaptativo</span></a>
-                <a href="#protection" class="block py-2 hover:text-white transition"><span class="lang-en">5. Prop Firm Failsafe</span><span class="lang-pt">5. Travas de Segurança</span></a>
+                <a href="#protection" class="block py-2 hover:text-white transition"><span class="lang-en">5. Safety Locks</span><span class="lang-pt">5. Travas de Segurança</span></a>
             </div>
         </aside>
 
@@ -204,8 +204,8 @@
                         <span class="lang-en">Why This Matters</span><span class="lang-pt">Por Que Isso Importa</span>
                     </p>
                     <p class="text-slate-400 text-sm leading-relaxed">
-                        <span class="lang-en">Most grid EAs open positions blindly at fixed intervals. QuantumGrid waits for mathematical confirmation before starting a cycle, reducing the number of cycles initiated during unfavorable conditions. Fewer entries during adverse market conditions historically corresponds to lower drawdown — relevant for funded accounts.</span>
-                        <span class="lang-pt">A maioria dos EAs de grid abrem posições cegamente em intervalos fixos. O QuantumGrid espera confirmação matemática antes de iniciar um ciclo, reduzindo o número de ciclos iniciados em condições desfavoráveis. Menos entradas em condições adversas de mercado historicamente corresponde a drawdown mais baixo — relevante para contas financiadas.</span>
+                        <span class="lang-en">Most grid EAs open positions blindly at fixed intervals. QuantumGrid waits for mathematical confirmation before starting a cycle, reducing the number of cycles initiated during unfavorable conditions. Fewer entries during adverse market conditions historically corresponds to lower drawdown.</span>
+                        <span class="lang-pt">A maioria dos EAs de grid abrem posições cegamente em intervalos fixos. O QuantumGrid espera confirmação matemática antes de iniciar um ciclo, reduzindo o número de ciclos iniciados em condições desfavoráveis. Menos entradas em condições adversas de mercado historicamente corresponde a drawdown mais baixo.</span>
                     </p>
                 </div>
             </section>
@@ -241,15 +241,15 @@
                 </div>
             </section>
 
-            <!-- 5. PROP FIRM FAILSAFES -->
+            <!-- 5. SAFETY LOCKS -->
             <section id="protection" class="scroll-mt-32">
                 <div class="flex items-center gap-4 mb-6">
                     <div class="w-10 h-10 rounded-xl bg-red-500/20 flex items-center justify-center text-red-500 font-bold text-xl">5</div>
-                    <h2 class="text-3xl font-bold uppercase italic"><span class="lang-en">Prop Firm Failsafes</span><span class="lang-pt">Travas de Segurança (Prop Firm)</span></h2>
+                    <h2 class="text-3xl font-bold uppercase italic"><span class="lang-en">Safety Locks</span><span class="lang-pt">Travas de Segurança</span></h2>
                 </div>
                 <p class="text-slate-400 text-sm leading-relaxed mb-6">
-                    <span class="lang-en">These controls follow the rules prop firms commonly set. QuantumGrid Pro has not been tested against any prop firm challenge, so check your program's rules before running it on a funded account.</span>
-                    <span class="lang-pt">Estes controles seguem as regras que as mesas proprietárias costumam definir. O QuantumGrid Pro não foi testado em nenhum desafio de mesa proprietária, então confira as regras do seu programa antes de usá-lo numa conta financiada.</span>
+                    <span class="lang-en">QuantumGrid Pro protects the account with a total drawdown lock and a cap on grid positions. It has no daily loss limit and has not been tested on any prop firm challenge, so check your program's daily and total loss rules before running it on a funded account.</span>
+                    <span class="lang-pt">O QuantumGrid Pro protege a conta com uma trava de drawdown total e um limite de posições no grid. Ele não tem limite de perda diária e não foi testado em nenhum desafio de mesa proprietária, então confira as regras de perda diária e total do seu programa antes de usá-lo numa conta financiada.</span>
                 </p>
                 
                 <div class="space-y-6">
@@ -257,24 +257,24 @@
                         <div class="absolute top-0 right-8 bg-red-500 text-white text-[10px] font-bold px-4 py-1.5 uppercase tracking-[0.2em] rounded-b-lg">Critical Risk Control</div>
                         <h3 class="text-xl font-bold text-white mb-3 flex items-center gap-2 mono mt-2">Max Drawdown lock (%) <span class="text-slate-500 text-sm">(Default: 15%)</span></h3>
                         <p class="text-slate-400 text-sm leading-relaxed">
-                            <span class="lang-en"><strong>The Account Guardian.</strong> This is the paramount setting for funded challenges. If your total floating loss reaches the configured percentage of your account balance, QuantumGrid is designed to engage an emergency shutdown, liquidating all open positions. This mechanism is engineered to help you stay within your Prop Firm's loss limits, though execution depends on broker conditions (slippage, gaps, requotes) at the moment of trigger. Configure the value below the strictest limit imposed by your funded program for additional safety margin.</span>
-                            <span class="lang-pt"><strong>O Guardião da Conta.</strong> Esta é a configuração suprema para desafios financiados. Se a sua perda flutuante total atingir a porcentagem configurada do saldo da conta, o QuantumGrid é projetado para acionar o desligamento de emergência, liquidando todas as posições abertas. Este mecanismo foi engenhado para ajudar você a permanecer dentro dos limites de perda da Mesa, embora a execução dependa das condições da corretora (slippage, gaps, requotes) no momento do disparo. Configure o valor abaixo do limite mais rígido imposto pelo seu programa financiado para uma margem adicional de segurança.</span>
+                            <span class="lang-en"><strong>The Account Guardian.</strong> This is the most important risk setting. If your total floating loss reaches the configured percentage of your account balance, QuantumGrid is designed to engage an emergency shutdown, liquidating all open positions. This mechanism is designed to cap your total loss, though execution depends on broker conditions (slippage, gaps, requotes) at the moment of trigger. If your account has a loss limit, set the value below it for an extra safety margin.</span>
+                            <span class="lang-pt"><strong>O Guardião da Conta.</strong> Esta é a configuração de risco mais importante. Se a sua perda flutuante total atingir a porcentagem configurada do saldo da conta, o QuantumGrid é projetado para acionar o desligamento de emergência, liquidando todas as posições abertas. Este mecanismo foi projetado para limitar a sua perda total, embora a execução dependa das condições da corretora (slippage, gaps, requotes) no momento do disparo. Se a sua conta tem um limite de perda, configure o valor abaixo dele para ter uma margem extra de segurança.</span>
                         </p>
                     </div>
 
                     <div class="card-gradient p-8 rounded-2xl">
                         <h3 class="text-xl font-bold text-emerald mb-3 flex items-center gap-2 mono">Basket Take Profit ($)</h3>
                         <p class="text-slate-400 text-sm leading-relaxed">
-                            <span class="lang-en">Closes the entire active cycle as soon as the combined profit of all grid positions reaches a fixed monetary target in your account currency (e.g., $1.00). Highly predictable and efficient for securing daily challenge goals.</span>
-                            <span class="lang-pt">Fecha o ciclo ativo inteiro assim que o lucro combinado de todas as posições do grid atingir um alvo monetário fixo na moeda da conta (ex: $1.00). Altamente previsível e eficiente para garantir a meta diária do desafio.</span>
+                            <span class="lang-en">Closes the entire active cycle as soon as the combined profit of all grid positions reaches a fixed monetary target in your account currency (e.g., $1.00). A predictable way to lock in each cycle's profit.</span>
+                            <span class="lang-pt">Fecha o ciclo ativo inteiro assim que o lucro combinado de todas as posições do grid atingir um alvo monetário fixo na moeda da conta (ex: $1.00). Uma forma previsível de garantir o lucro de cada ciclo.</span>
                         </p>
                     </div>
 
                     <div class="card-gradient p-8 rounded-2xl">
                         <h3 class="text-xl font-bold text-emerald mb-3 flex items-center gap-2 mono">Max basket positions <span class="text-slate-500 text-sm">(Default: 6)</span></h3>
                         <p class="text-slate-400 text-sm leading-relaxed">
-                            <span class="lang-en">Hard cap on the maximum number of grid positions per cycle. Combined with the adaptive spacing and lot scaling, this bounds the worst-case exposure to a predictable maximum — a critical property for funded account rules where exposure ceilings must be deterministic.</span>
-                            <span class="lang-pt">Limite rígido do número máximo de posições do grid por ciclo. Combinado com o espaçamento adaptativo e escalonamento de lote, este parâmetro limita a exposição no pior cenário a um máximo previsível — uma propriedade crítica para regras de contas financiadas onde os tetos de exposição precisam ser determinísticos.</span>
+                            <span class="lang-en">Hard cap on the maximum number of grid positions per cycle. Combined with the adaptive spacing and lot scaling, this bounds the worst-case exposure to a predictable maximum.</span>
+                            <span class="lang-pt">Limite rígido do número máximo de posições do grid por ciclo. Combinado com o espaçamento adaptativo e escalonamento de lote, este parâmetro limita a exposição no pior cenário a um máximo previsível.</span>
                         </p>
                     </div>
                 </div>
