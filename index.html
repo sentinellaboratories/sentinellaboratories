@@ -413,8 +413,8 @@
                 <span class="lang-pt">Análise de <span class="text-emerald">Robustez</span></span>
             </h2>
             <p class="text-slate-400 text-center max-w-2xl mx-auto mb-4 text-sm leading-relaxed">
-                <span class="lang-en">2,000-iteration Monte Carlo resampling plus 14-year temporal stability testing on the realized track record. An internal analysis, published with every caveat included — not a third-party certification.</span>
-                <span class="lang-pt">Reamostragem Monte Carlo de 2.000 iterações mais teste de estabilidade temporal de 14 anos sobre o track record realizado. Uma análise interna, publicada com todos os alertas incluídos — não é uma certificação de terceiros.</span>
+                <span class="lang-en">20,000-run Monte Carlo testing plus year-by-year temporal stability testing on the realized track record. An internal analysis, published with every caveat included — not a third-party certification.</span>
+                <span class="lang-pt">Teste Monte Carlo de 20.000 rodadas mais teste de estabilidade temporal ano a ano sobre o track record realizado. Uma análise interna, publicada com todos os alertas incluídos — não é uma certificação de terceiros.</span>
             </p>
 
             <!-- Verdict + KPIs -->
@@ -447,23 +447,23 @@
             <div class="grid md:grid-cols-2 gap-6 mb-6">
                 <div class="card-gradient p-4 rounded-2xl">
                     <div class="bg-white rounded-xl p-2 mb-3">
-                        <img src="assets/robustness/equity-curve.png" alt="QuantumGrid Smart 14-year equity curve" class="w-full h-auto rounded" loading="lazy">
+                        <img src="assets/robustness/upload-7dc41aa39c2c3653.png" alt="QuantumGrid Smart balance at each year end, 2012 to 2026" class="w-full h-auto rounded" loading="lazy">
                     </div>
-                    <p class="text-slate-500 text-xs text-center italic"><span class="lang-en">Realized balance — 14-year backtest, EURUSD M15.</span><span class="lang-pt">Saldo realizado — backtest de 14 anos, EURUSD M15.</span></p>
+                    <p class="text-slate-500 text-xs text-center italic"><span class="lang-en">Realized balance at each year end — 14-year backtest, EURUSD M15.</span><span class="lang-pt">Saldo realizado no fim de cada ano — backtest de 14 anos, EURUSD M15.</span></p>
                 </div>
                 <div class="card-gradient p-4 rounded-2xl">
                     <div class="bg-white rounded-xl p-2 mb-3">
-                        <img src="assets/robustness/mc-simulated-paths.png" alt="Monte Carlo simulated equity paths" class="w-full h-auto rounded" loading="lazy">
+                        <img src="assets/robustness/upload-0552570a9849b02c.png" alt="Monte Carlo max balance drawdown percentiles" class="w-full h-auto rounded" loading="lazy">
                     </div>
-                    <p class="text-slate-500 text-xs text-center italic"><span class="lang-en">2,000 Monte Carlo resamples of the same trades — edge holds across reordering.</span><span class="lang-pt">2.000 reamostragens Monte Carlo dos mesmos trades — o edge se sustenta na reordenação.</span></p>
+                    <p class="text-slate-500 text-xs text-center italic"><span class="lang-en">Max balance drawdown across 20,000 Monte Carlo runs of the same 1,726 trades. P95 3.63%; no run ended below the start.</span><span class="lang-pt">Drawdown máximo de saldo em 20.000 rodadas Monte Carlo dos mesmos 1.726 trades. P95 3,63%; nenhuma rodada terminou abaixo do início.</span></p>
                 </div>
             </div>
 
             <!-- Grid caveat, compact -->
             <div class="bg-yellow-500/10 border border-yellow-500/30 rounded-2xl p-5 mb-8 max-w-3xl mx-auto text-center">
                 <p class="text-slate-300 text-sm leading-relaxed">
-                    <span class="lang-en">⚠️ Max <strong>equity</strong> (floating) drawdown (15.47%) is about 5.5× the max balance drawdown (2.82%), characteristic of grid systems. <strong>Size your lot against the equity figure.</strong> *Monte Carlo resamples closed trades only (2,000 resamples); it does not capture floating drawdown. Parameters were selected on the same history shown (in-sample). All drawdown figures: MT5 relative drawdown.</span>
-                    <span class="lang-pt">⚠️ O drawdown máximo de <strong>capital líquido</strong> (flutuante) (15,47%) é cerca de 5,5× o drawdown máximo de saldo (2,82%), característico de sistemas de grid. <strong>Dimensione seu lote pela figura de capital líquido.</strong> *O Monte Carlo reamostra apenas trades fechados (2.000 reamostragens); não captura drawdown flutuante. Os parâmetros foram escolhidos sobre o mesmo histórico exibido (in-sample). Todos os drawdowns: drawdown relativo do MT5.</span>
+                    <span class="lang-en">⚠️ Max <strong>equity</strong> (floating) drawdown (15.47%) is about 5.5× the max balance drawdown (2.82%), characteristic of grid systems. <strong>Size your lot against the equity figure.</strong> Equity drawdown is 15.47% relative, 11.61% maximal. *Monte Carlo uses closed trades only (20,000 runs); it does not capture floating drawdown, so it understates grid risk. Parameters were selected on the same history shown (in-sample). All drawdown figures: MT5 relative drawdown.</span>
+                    <span class="lang-pt">⚠️ O drawdown máximo de <strong>capital líquido</strong> (flutuante) (15,47%) é cerca de 5,5× o drawdown máximo de saldo (2,82%), característico de sistemas de grid. <strong>Dimensione seu lote pela figura de capital líquido.</strong> O drawdown de capital é 15,47% relativo e 11,61% máximo. *O Monte Carlo usa apenas trades fechados (20.000 rodadas); não captura drawdown flutuante, então subestima o risco do grid. Os parâmetros foram escolhidos sobre o mesmo histórico exibido (in-sample). Todos os drawdowns: drawdown relativo do MT5.</span>
                 </p>
             </div>
 
