@@ -1,0 +1,25 @@
+# Sentinel Quant Labs
+
+> Sentinel Quant Labs builds Expert Advisors (automated trading algorithms) for MetaTrader 5: SentinelFX, QuantumGrid Pro and QuantumGrid Smart. Each is sold as a lifetime licence for one MT5 account, or given free to traders who open an Exness account through the Sentinel partner link. Backtests are historical simulations and do not guarantee future results.
+
+## Products
+
+- [QuantumGrid Smart guide](https://sentinellaboratories.com/quantum_smart_guide.html): the flagship EA. 14-year backtest on EURUSD M15 with real ticks (2012 to 2026): profit factor 4.85, 1,726 trades, net profit $36,041, max equity drawdown 15.47% and max balance drawdown 2.82% (MT5 relative). Runs on Hedging or Netting accounts. Launch price $249.
+- [QuantumGrid Pro guide](https://sentinellaboratories.com/quantum_guide.html): selective grid entries with a hard drawdown lock and a cap on grid positions. 7-year backtest (2019 to 2026): profit factor 2.37, max equity drawdown 13.81%. Needs a Hedging account. Launch price $199.
+- [SentinelFX guide](https://sentinellaboratories.com/sentinelfx_guide.html): aggressive growth with continuous market participation. 7-year backtest (2019 to 2026): profit factor 1.48, max equity drawdown 19.04%. Needs a Hedging account. Launch price $149.
+
+## Robustness
+
+- [QuantumGrid Smart robustness analysis](https://sentinellaboratories.com/quantum_smart_guide.html#robustness): an internal analysis, not a third-party certification. 20,000-run Monte Carlo on closed trades plus year-by-year stability. The Monte Carlo does not capture floating drawdown, so it understates grid risk. Parameters were chosen on the same history shown (in-sample).
+
+## Live results
+
+- [Myfxbook profile](https://www.myfxbook.com/members/SentinelLabs): live portfolios on Exness cent accounts.
+- [Forex Factory profile](https://www.forexfactory.com/sentinellabs): the same accounts on Forex Factory.
+
+## Buying and support
+
+- [Home page with pricing and FAQ](https://sentinellaboratories.com/): direct purchase by card (Stripe) or USDT, free access through Exness, broker and deposit questions.
+- [Terms and refund policy](https://sentinellaboratories.com/terms.html): licence terms, 7-day refund on direct purchases, risk disclosure and privacy.
+- [Telegram bot](https://t.me/sentinellabs_bot): free access requests and support.
+- Email: contact@sentinellaboratories.com
